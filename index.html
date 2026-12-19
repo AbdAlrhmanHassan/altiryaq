@@ -168,8 +168,8 @@ let cart={};
 try{cart=JSON.parse(localStorage.getItem("cart_v3")||"{}")||{}}catch(e){cart={}}
 const save=()=>{try{localStorage.setItem("cart_v3",JSON.stringify(cart))}catch(e){}};
 let q="",cat="all";
-const ORDER=["الأم والطفل","العناية الشخصية","العناية بالشعر","الفم والأسنان","القطن والإسعافات","مستلزمات طبية"];
-const $=id=>document.getElementById(id);
+const ORDER=["الأم والطفل","العناية الشخصية","العناية بالشعر","الفم والأسنان","القطن والإسعافات","مستلزمات طبية","المستلزمات الرياضية"];
+  const $=id=>document.getElementById(id);
 const norm=s=>s.replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/[ًٌٍَُِّْ]/g,"").toLowerCase();
 const key=p=>p.n; // السلة مربوطة باسم الصنف عشان ما تخرب لما يتغير الترتيب
 const pic=p=>p.img?`<img src="${esc(p.img)}" alt="${esc(p.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=window.BOX_SVG">`:BOX;
